@@ -1,0 +1,13 @@
+node_modules/
+raw/
+data/
+work/
+_work/
+shots/
+qa-shots.mjs
+qa.mjs
+*.py
+.DS_Store
+*.log
+.env
+.21st/
